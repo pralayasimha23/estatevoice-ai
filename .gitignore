@@ -1,0 +1,26 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+data/datablow_cache/
+data/media_cache/
+data/offline_shortlist.json
+data/meridian_real_autoreport.csv
+reports/*.xlsx
+reports/*.pptx
+autoreport/Monthly Reports/
+autoreport/Media Plans/
+autoreport/Media Plan Projections/Database and Data/
+autoreport/Media Plan Projections/Documentation/
+autoreport/Media Plan Projections/Monthly_Budget_Input.xlsx
+autoreport/README.md
+autoreport/**/*.xlsx
+autoreport/**/*.csv
+autoreport/**/*.db
+autoreport/**/*.pdf
+~$*
+*.log

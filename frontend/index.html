@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EstateVoice AI — Live Human Co-Pilot</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%23090d18'/%3E%3Ccircle cx='16' cy='16' r='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.js"></script>
+  <link rel="stylesheet" href="/static/styles.css?v=29" />
+</head>
+
+<body>
+  <div class="split-shell">
+    <!-- LEFT 30%: Photorealistic Studio Avatar Stage -->
+    <aside class="avatar-panel">
+      <div class="avatar-top-bar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-name">EstateVoice AI</span>
+        </div>
+        <span id="liveBadge" class="status-pill status-idle">
+          <span class="pill-dot"></span>
+          <span id="liveStatusText">Ready</span>
+        </span>
+      </div>
+
+      <div id="avatarStage" class="avatar-stage state-idle">
+        <img id="avatarPhoto" class="avatar-photo" src="/static/avatar-portrait.jpg" alt="Aria — EstateVoice AI" />
+        <video id="simliVideo" class="simli-video hidden" autoplay playsinline></video>
+        <audio id="simliAudio" autoplay></audio>
+        <canvas id="voiceWaveCanvas" width="420" height="56"></canvas>
+        <div class="avatar-vignette"></div>
+        <div class="avatar-caption">
+          <div class="avatar-name">Aria • Marketing Co-Pilot</div>
+          <div id="avatarSub" class="avatar-sub">Simli Neural Video + Gemini Live Voice</div>
+        </div>
+      </div>
+
+      <div class="avatar-controls">
+        <label class="noise-toggle" title="Filter site-visit background noise">
+          <input type="checkbox" id="noiseFilterToggle" checked />
+          <span>Site Noise Filter</span>
+        </label>
+
+        <div class="call-buttons">
+          <button id="micBtn" class="call-btn call-start">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+              <line x1="12" x2="12" y1="19" y2="22" />
+            </svg>
+            <span id="micBtnLabel">Start Live Call</span>
+          </button>
+          <button id="interruptBtn" class="call-btn call-ghost hidden">Barge-In</button>
+          <button id="endBtn" class="call-btn call-end hidden">End</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT 70%: Clean Chat & Dynamic Charts Canvas -->
+    <main class="chat-panel">
+      <header class="chat-header">
+        <div class="chat-header-title">Live Conversation &amp; Visual Insights</div>
+        <div class="chat-header-actions">
+          <span id="roiImpactPill" class="roi-impact-pill" title="Tasks automated &amp; team time saved in this session">⚡ <span id="roiTaskCount">0</span> Automated • ⏱ <span id="roiMinsSaved">0</span>m Saved</span>
+          <button id="libraryBtn" type="button" class="clear-btn" onclick="window.openCommandLibrary && window.openCommandLibrary()" title="View all voice commands &amp; app capabilities">📚 Library</button>
+          <button id="resetBtn" class="clear-btn hidden">New Session</button>
+        </div>
+      </header>
+
+      <div id="noticeBanner" class="notice-banner hidden"></div>
+
+      <div id="emptyHero" class="empty-hero">
+        <div class="empty-orb"></div>
+        <h2>Talk to Aria in English or Hinglish</h2>
+        <p>
+          Click <strong>Start Live Call</strong> on the left and speak naturally, or open <strong>📚 Library</strong> at the top right to see every voice command.
+        </p>
+      </div>
+
+      <div id="conversationFeed" class="conversation-feed hidden"></div>
+
+      <form id="textChatForm" class="text-chat-bar">
+        <input id="assetFileInput" type="file" accept="image/*,.pdf" class="hidden" />
+        <button id="assetUploadBtn" type="button" class="upload-clip-btn"
+          title="Upload competitor ad or brochure (Image / PDF)">📎</button>
+        <input id="textChatInput" type="text" class="text-chat-input" placeholder="Ask Aria..." autocomplete="off" />
+        <button id="textChatSendBtn" type="submit" class="text-chat-send">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <!-- Separate Activity Window (opens when running tasks while Meeting Notes are active) -->
+  <div id="activitySideWindow" class="activity-win hidden" role="region" aria-label="Live Activity Window">
+    <div class="activity-win-header">
+      <div class="activity-win-title-wrap">
+        <span class="activity-win-badge">● Meeting Notes Active</span>
+        <span id="activityWinTitle" class="activity-win-title">Live Activity Window</span>
+      </div>
+      <button id="activityWinCloseBtn" type="button" class="clear-btn" title="Close Activity Window">✕ Close</button>
+    </div>
+    <div id="activityWinBody" class="activity-win-body"></div>
+  </div>
+
+  <!-- Voice Command Library Modal -->
+  <div id="commandLibraryModal" class="lib-modal hidden" role="dialog" aria-modal="true" aria-labelledby="libModalTitle">
+    <div class="lib-backdrop" id="libBackdrop"></div>
+    <div class="lib-dialog">
+      <div class="lib-header">
+        <div>
+          <h3 id="libModalTitle">📚 Aria Voice Command Library</h3>
+          <p class="lib-sub">Things you can ask Aria — say any of these on a call, or click one to try it now.</p>
+        </div>
+        <button id="libCloseBtn" type="button" class="clear-btn" aria-label="Close Library">✕ Close</button>
+      </div>
+      <div class="lib-search-wrap">
+        <input id="libSearchInput" type="text" class="text-chat-input" placeholder="Search (e.g. meeting, budget, ads, excel, whatsapp, newspaper)..." />
+      </div>
+      <div id="libContent" class="lib-content"></div>
+    </div>
+  </div>
+
+  <script src="/static/library.js?v=6"></script>
+  <script type="module" src="/static/app.js?v=47"></script>
+</body>
+
+</html>

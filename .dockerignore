@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+submission/
+deploy/
+reports/*.xlsx
+reports/*.pptx
+autoreport/__pycache__/
+autoreport/**/__pycache__/

@@ -1,0 +1,90 @@
+{
+  "session_id": "MTG-20261205-181803",
+  "title": "Google Meet Strategy Sync",
+  "meeting_mode": "google_meet",
+  "participants": [],
+  "notes": {
+    "executive_summary": "Captured 2 key discussion point(s) from 'Google Meet Strategy Sync' (Google Meet).",
+    "key_points": [
+      {
+        "category": "Leads & CRM",
+        "point": "[18:18:14] Meeting Mic: VDNB customers ko WhatsApp blast bhejo SkyIsTheLimit ke liye",
+        "highlight": "Point #1"
+      },
+      {
+        "category": "Leads & CRM",
+        "point": "VDNB customers ko WhatsApp blast bhejo SkyIsTheLimit ke liye",
+        "highlight": "Point #2"
+      }
+    ],
+    "decisions": [
+      "[18:18:14] Meeting Mic: VDNB customers ko WhatsApp blast bhejo SkyIsTheLimit ke liye",
+      "VDNB customers ko WhatsApp blast bhejo SkyIsTheLimit ke liye"
+    ],
+    "action_items": [
+      {
+        "task": "Circulate 'Google Meet Strategy Sync' notes and align on next deliverables",
+        "owner": "Aria / Marketing Lead",
+        "due": "Tomorrow"
+      }
+    ],
+    "next_steps": "Notes saved to workspace archive and shared with all meeting participants.",
+    "detected_actions": [
+      {
+        "action_id": "ACT-FA1C61CF",
+        "action_type": "wablast_campaign",
+        "badge": "\ud83d\udce2 WABlast Campaign",
+        "compliance_badge": "\ud83d\udee1\ufe0f DND & Opt-In Verified",
+        "title": "Clean CRM & Schedule WhatsApp Blast (VDNB \u2014 SkyIsTheLimit)",
+        "summary": "On approval: cleans CRM leads for SkyIsTheLimit, prepares template, and schedules WhatsApp blast for VDNB customers in the WABlast dashboard.",
+        "source_quote": "[18:18:14] Meeting Mic: VDNB customers ko WhatsApp blast bhejo SkyIsTheLimit ke liye",
+        "params": {
+          "project": "SkyIsTheLimit",
+          "segment": "VDNB",
+          "schedule_time": "Immediate",
+          "campaign_theme": "SkyIsTheLimit VDNB Outreach"
+        },
+        "questions": [
+          {
+            "key": "project",
+            "label": "Which Project?",
+            "type": "select",
+            "options": [
+              "SkyIsTheLimit",
+              "BeCloud",
+              "Aurum Heights",
+              "Verdant Villas"
+            ],
+            "value": "SkyIsTheLimit",
+            "required": true
+          },
+          {
+            "key": "segment",
+            "label": "Customer Segment?",
+            "type": "select",
+            "options": [
+              "VDNB",
+              "Hot",
+              "Warm",
+              "Cold",
+              "All"
+            ],
+            "value": "VDNB",
+            "required": true
+          },
+          {
+            "key": "schedule_time",
+            "label": "Schedule Time",
+            "type": "text",
+            "placeholder": "e.g. Immediate or Today 6:00 PM",
+            "value": "Immediate",
+            "required": false
+          }
+        ],
+        "status": "pending_approval"
+      }
+    ]
+  },
+  "raw_transcript": "[18:18:14] Meeting Mic: VDNB customers ko WhatsApp blast bhejo SkyIsTheLimit ke liye\nVDNB customers ko WhatsApp blast bhejo SkyIsTheLimit ke liye",
+  "ended_at": "2026-12-05T18:18:37"
+}

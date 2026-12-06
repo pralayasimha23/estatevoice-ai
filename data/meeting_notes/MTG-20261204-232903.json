@@ -1,0 +1,35 @@
+{
+  "session_id": "MTG-20261204-232903",
+  "title": "Google Meet Strategy Sync",
+  "meeting_mode": "google_meet",
+  "participants": [],
+  "notes": {
+    "executive_summary": "Captured 2 key discussion point(s) from 'Google Meet Strategy Sync' (Google Meet).",
+    "key_points": [
+      {
+        "category": "Strategy",
+        "point": "[23:29:03] Meeting: There are no sales in Gusian.",
+        "highlight": "Point #1"
+      },
+      {
+        "category": "Leads & CRM",
+        "point": "Is there any other way to increase site visits?",
+        "highlight": "Point #2"
+      }
+    ],
+    "decisions": [
+      "[23:29:03] Meeting: There are no sales in Gusian.",
+      "Is there any other way to increase site visits?"
+    ],
+    "action_items": [
+      {
+        "task": "Circulate 'Google Meet Strategy Sync' notes and align on next deliverables",
+        "owner": "Aria / Marketing Lead",
+        "due": "Tomorrow"
+      }
+    ],
+    "next_steps": "Notes saved to workspace archive and shared with all meeting participants."
+  },
+  "raw_transcript": "[23:29:03] Meeting: There are no sales in Gusian. Is there any other way to increase site visits?",
+  "ended_at": "2026-12-04T23:48:38"
+}

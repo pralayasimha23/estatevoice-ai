@@ -1,0 +1,146 @@
+{
+  "session_id": "MTG-20261205-200040",
+  "title": "Google Meet Strategy Sync",
+  "meeting_mode": "google_meet",
+  "participants": [
+    "praleosimha@yahoo.com"
+  ],
+  "notes": {
+    "executive_summary": "Captured 9 key discussion point(s) from 'Google Meet Strategy Sync' (Google Meet).",
+    "key_points": [
+      {
+        "category": "Leads & CRM",
+        "point": "[20:00:58] Voice: Raju you have done last site visit in 403.",
+        "highlight": "Point #1"
+      },
+      {
+        "category": "Creatives & Offers",
+        "point": "[20:01:11] Voice: No, sir, I went to TWSA.",
+        "highlight": "Point #2"
+      },
+      {
+        "category": "Budget & ROI",
+        "point": "[20:01:21] Voice: What about what happening to the hoarding airport hoarding it was fixed or what when is coming or not this Monday.",
+        "highlight": "Point #3"
+      },
+      {
+        "category": "Creatives & Offers",
+        "point": "[20:01:37] Voice: Can you shortlist did you shortlist Hyderabad hoarding there?",
+        "highlight": "Point #4"
+      },
+      {
+        "category": "Creatives & Offers",
+        "point": "[20:01:50] Voice: Did you check with newspaper and TV ad as well for our upcoming Villa launch?",
+        "highlight": "Point #5"
+      },
+      {
+        "category": "Strategy",
+        "point": "[20:02:07] Voice: Yes Rakesh, with them I need to shortlist few more based on their price and based on other things.",
+        "highlight": "Point #6"
+      },
+      {
+        "category": "Creatives & Offers",
+        "point": "I need to shortlist and need to create a media plan for offline marketing.",
+        "highlight": "Point #7"
+      },
+      {
+        "category": "Budget & ROI",
+        "point": "[20:02:24] Voice: That's good and once this is done, please send me that media plan with all the vendor details, okay?",
+        "highlight": "Point #8"
+      },
+      {
+        "category": "Leads & CRM",
+        "point": "[20:02:25] Meeting: Generate offline media plan with shortlisted vendors & send details.",
+        "highlight": "Point #9"
+      }
+    ],
+    "decisions": [
+      "[20:00:58] Voice: Raju you have done last site visit in 403.",
+      "[20:01:11] Voice: No, sir, I went to TWSA.",
+      "[20:01:21] Voice: What about what happening to the hoarding airport hoarding it was fixed or what when is coming or not this Monday."
+    ],
+    "action_items": [
+      {
+        "task": "[20:01:50] Voice: Did you check with newspaper and TV ad as well for our upcoming Villa launch?",
+        "owner": "praleosimha@yahoo.com",
+        "due": "This Week"
+      },
+      {
+        "task": "[20:02:24] Voice: That's good and once this is done, please send me that media plan with all the vendor details, okay?",
+        "owner": "praleosimha@yahoo.com",
+        "due": "This Week"
+      },
+      {
+        "task": "[20:02:25] Meeting: Generate offline media plan with shortlisted vendors & send details.",
+        "owner": "praleosimha@yahoo.com",
+        "due": "This Week"
+      }
+    ],
+    "next_steps": "Notes saved to workspace archive and shared with all meeting participants.",
+    "detected_actions": [
+      {
+        "action_id": "ACT-323BCF76",
+        "action_type": "offline_media_plan",
+        "badge": "\ud83d\uddfa\ufe0f Offline Media Plan",
+        "compliance_badge": "\ud83d\udee1\ufe0f Rate Card Verified",
+        "title": "Build Offline Marketing Plan (Hyderabad)",
+        "summary": "Generates an offline media plan across hoardings, newspapers, radio, cinema, and TV.",
+        "source_quote": "[20:01:21] Voice: What about what happening to the hoarding airport hoarding it was fixed or what when is coming or not this Monday.",
+        "params": {
+          "city": "Hyderabad"
+        },
+        "questions": [
+          {
+            "key": "city",
+            "label": "Target City",
+            "type": "text",
+            "placeholder": "e.g. Hyderabad",
+            "value": "Hyderabad",
+            "required": true
+          }
+        ],
+        "status": "pending_approval"
+      },
+      {
+        "action_id": "ACT-0F8AD6A2",
+        "action_type": "media_plan",
+        "badge": "\ud83d\udcc5 Digital Media Plan",
+        "compliance_badge": "\ud83d\udee1\ufe0f Budget Guardrails Checked",
+        "title": "Generate Digital Media Plan (January 2027)",
+        "summary": "Creates channel-wise budget allocation table and downloadable Excel plan.",
+        "source_quote": "[20:02:24] Voice: That's good and once this is done, please send me that media plan with all the vendor details, okay?",
+        "params": {
+          "month": "January 2027",
+          "project": "SkyIsTheLimit"
+        },
+        "questions": [
+          {
+            "key": "month",
+            "label": "Target Month",
+            "type": "text",
+            "placeholder": "e.g. January 2027",
+            "value": "January 2027",
+            "required": true
+          },
+          {
+            "key": "project",
+            "label": "Project",
+            "type": "select",
+            "options": [
+              "All Projects",
+              "SkyIsTheLimit",
+              "BeCloud",
+              "Aurum Heights",
+              "Verdant Villas"
+            ],
+            "value": "SkyIsTheLimit",
+            "required": false
+          }
+        ],
+        "status": "pending_approval"
+      }
+    ]
+  },
+  "raw_transcript": "[20:00:58] Voice: Raju you have done last site visit in 403.\n[20:01:11] Voice: No, sir, I went to TWSA.\n[20:01:21] Voice: What about what happening to the hoarding airport hoarding it was fixed or what when is coming or not this Monday.\n[20:01:37] Voice: Can you shortlist did you shortlist Hyderabad hoarding there?\n[20:01:50] Voice: Did you check with newspaper and TV ad as well for our upcoming Villa launch?\n[20:02:07] Voice: Yes Rakesh, with them I need to shortlist few more based on their price and based on other things. I need to shortlist and need to create a media plan for offline marketing.\n[20:02:24] Voice: That's good and once this is done, please send me that media plan with all the vendor details, okay?\n[20:02:25] Meeting: Generate offline media plan with shortlisted vendors & send details.",
+  "ended_at": "2026-12-05T20:02:37"
+}

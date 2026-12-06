@@ -1,0 +1,15 @@
+[Unit]
+Description=EstateVoice AI FastAPI + Gemini Live Server
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/estatevoice-gemini-bot
+EnvironmentFile=/opt/estatevoice-gemini-bot/.env
+ExecStart=/opt/estatevoice-gemini-bot/.venv/bin/uvicorn backend.main:app --host 127.0.0.1 --port 8000
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

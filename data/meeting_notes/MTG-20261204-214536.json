@@ -1,0 +1,31 @@
+{
+  "session_id": "MTG-20261204-214536",
+  "title": "Site Office Review",
+  "meeting_mode": "offline",
+  "participants": [
+    "site@estatevoice.ai"
+  ],
+  "notes": {
+    "executive_summary": "Captured 1 key discussion point(s) from 'Site Office Review' (Offline Meeting).",
+    "key_points": [
+      {
+        "category": "Creatives & Offers",
+        "point": "[21:45:36] Sales Head: Reviewed walk-in conversions and weekend site visit cab pickup.",
+        "highlight": "Point #1"
+      }
+    ],
+    "decisions": [
+      "[21:45:36] Sales Head: Reviewed walk-in conversions and weekend site visit cab pickup."
+    ],
+    "action_items": [
+      {
+        "task": "Circulate 'Site Office Review' notes and align on next deliverables",
+        "owner": "site@estatevoice.ai",
+        "due": "Tomorrow"
+      }
+    ],
+    "next_steps": "Notes saved to workspace archive and shared with all meeting participants."
+  },
+  "raw_transcript": "[21:45:36] Sales Head: Reviewed walk-in conversions and weekend site visit cab pickup.",
+  "ended_at": "2026-12-04T21:45:41"
+}

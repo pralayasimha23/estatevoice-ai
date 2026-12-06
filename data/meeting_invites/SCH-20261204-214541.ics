@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EstateVoice AI//Meeting Scheduler//EN
+METHOD:REQUEST
+BEGIN:VEVENT
+UID:SCH-20261204-214541@estatevoice.ai
+DTSTAMP:20261204T214541
+DTSTART:20261206T153000
+DTEND:20261206T160000
+SUMMARY:Real Estate Marketing Sync
+DESCRIPTION:schedule meeting on 2026-12-06 15:30 with rahul@estatevoice.ai, priya@estatevoice.ai
+LOCATION:https://meet.google.com/e9c-01b8-5da
+ATTENDEE;CN=rahul@estatevoice.ai;RSVP=TRUE:mailto:rahul@estatevoice.ai
+ATTENDEE;CN=priya@estatevoice.ai;RSVP=TRUE:mailto:priya@estatevoice.ai
+END:VEVENT
+END:VCALENDAR

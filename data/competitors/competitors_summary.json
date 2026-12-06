@@ -1,0 +1,280 @@
+{
+  "configured": true,
+  "running": false,
+  "competitors": [
+    {
+      "name": "ASBL",
+      "added_at": "2026-11-24T10:18:27.710000+00:00",
+      "hyderabad_only": false,
+      "meta_page_ids": [
+        "197114594534023"
+      ],
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "last_counts": {
+        "meta": 30
+      },
+      "last_error": null,
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "ads": {
+        "meta": 41,
+        "google": 0
+      }
+    },
+    {
+      "name": "Aparna",
+      "added_at": "2026-11-05T04:53:03.523000+00:00",
+      "search_term": "Aparna Constructions",
+      "meta_page_ids": [
+        "327756187322542"
+      ],
+      "last_counts": {
+        "meta": 30
+      },
+      "last_error": null,
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "hyderabad_only": false,
+      "ads": {
+        "meta": 72,
+        "google": 0
+      }
+    },
+    {
+      "name": "Auro Realty",
+      "added_at": "2026-11-24T10:18:27.734000+00:00",
+      "hyderabad_only": false,
+      "meta_page_ids": [
+        "227123604861054"
+      ],
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "last_counts": {
+        "meta": 30
+      },
+      "last_error": null,
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "ads": {
+        "meta": 34,
+        "google": 0
+      }
+    },
+    {
+      "name": "Brigade",
+      "added_at": "2026-11-24T10:18:27.779000+00:00",
+      "search_term": "Brigade Group",
+      "hyderabad_only": true,
+      "meta_page_ids": [
+        "382990208485386"
+      ],
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "last_counts": {
+        "meta": 4
+      },
+      "last_error": null,
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "ads": {
+        "meta": 4,
+        "google": 0
+      }
+    },
+    {
+      "name": "Candeur Constructions",
+      "added_at": "2026-11-24T10:18:27.745000+00:00",
+      "search_term": "Candeur",
+      "hyderabad_only": true,
+      "meta_page_ids": [
+        "101004602975355",
+        "101355709496547",
+        "105704182122296",
+        "1092424113945754",
+        "662608826939388",
+        "937119099492548",
+        "980519648474316",
+        "994928157034509"
+      ],
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "last_counts": {
+        "meta": 50
+      },
+      "last_error": null,
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "discover": true,
+      "match_name": "Candeur",
+      "ads": {
+        "meta": 78,
+        "google": 0
+      }
+    },
+    {
+      "name": "Godrej Properties",
+      "added_at": "2026-11-24T10:18:27.768000+00:00",
+      "hyderabad_only": true,
+      "meta_page_ids": [
+        "104995355955883",
+        "117351268063894",
+        "251514708209239",
+        "829460980259584"
+      ],
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "last_counts": {
+        "meta": 0
+      },
+      "last_error": null,
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "ads": {
+        "meta": 46,
+        "google": 0
+      }
+    },
+    {
+      "name": "Honer Homes",
+      "added_at": "2026-11-02T12:35:50.232000+00:00",
+      "last_counts": {
+        "meta": 30
+      },
+      "last_error": null,
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "meta_page_ids": [
+        "366379070413038"
+      ],
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "ads": {
+        "meta": 87,
+        "google": 0
+      }
+    },
+    {
+      "name": "Prestige",
+      "added_at": "2026-11-24T10:18:27.698000+00:00",
+      "search_term": "Prestige Group",
+      "hyderabad_only": true,
+      "meta_page_ids": [
+        "126303260722225"
+      ],
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "last_counts": {
+        "meta": 1
+      },
+      "last_error": null,
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "ads": {
+        "meta": 1,
+        "google": 0
+      }
+    },
+    {
+      "name": "Rajapushpa",
+      "added_at": "2026-11-02T12:35:50.180000+00:00",
+      "last_counts": {
+        "meta": 22
+      },
+      "last_error": null,
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "meta_page_ids": [
+        "1308573525668606",
+        "275132485839718"
+      ],
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "hyderabad_only": false,
+      "ads": {
+        "meta": 42,
+        "google": 0
+      }
+    },
+    {
+      "name": "Sumadhura",
+      "added_at": "2026-11-24T10:18:27.756000+00:00",
+      "search_term": "Sumadhura Group",
+      "hyderabad_only": true,
+      "meta_page_ids": [
+        "1113330771864564",
+        "428315597270574"
+      ],
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "last_counts": {
+        "meta": 28
+      },
+      "last_error": null,
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "ads": {
+        "meta": 30,
+        "google": 0
+      }
+    },
+    {
+      "name": "Vaasavi",
+      "added_at": "2026-11-24T10:18:27.722000+00:00",
+      "search_term": "Vaasavi Group",
+      "hyderabad_only": false,
+      "meta_page_ids": [
+        "1574331056206677"
+      ],
+      "last_attempt": "2026-11-27T00:32:44.601000+00:00",
+      "last_error": null,
+      "last_counts": {
+        "meta": 30
+      },
+      "last_refreshed": "2026-11-27T00:32:44.601000+00:00",
+      "ads": {
+        "meta": 33,
+        "google": 0
+      }
+    },
+    {
+      "name": "casagrand",
+      "added_at": "2026-12-01T10:11:17.140000+00:00",
+      "ads": {
+        "meta": 0,
+        "google": 0
+      }
+    }
+  ],
+  "last_run": {
+    "trigger": "dashboard",
+    "started_at": "2026-11-27T00:32:44.574000+00:00",
+    "status": "success",
+    "errors": [],
+    "counts": {
+      "Rajapushpa": {
+        "meta": 22
+      },
+      "Honer Homes": {
+        "meta": 30
+      },
+      "Aparna": {
+        "meta": 30
+      },
+      "Prestige": {
+        "meta": 1
+      },
+      "ASBL": {
+        "meta": 30
+      },
+      "Vaasavi": {
+        "meta": 30
+      },
+      "Auro Realty": {
+        "meta": 30
+      },
+      "Candeur Constructions": {
+        "meta": 50
+      },
+      "Sumadhura": {
+        "meta": 28
+      },
+      "Godrej Properties": {
+        "meta": 0
+      },
+      "Brigade": {
+        "meta": 4
+      }
+    },
+    "finished_at": "2026-11-27T00:47:24.928000+00:00",
+    "visual_groups": {
+      "hashed": 56,
+      "unreadable": 0,
+      "in_duplicate_groups": 322
+    }
+  },
+  "schedule": "Every 10 days",
+  "next_refresh": "2026-12-07T00:32:44.574000+00:00"
+}

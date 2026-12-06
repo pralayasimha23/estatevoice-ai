@@ -1,0 +1,35 @@
+{
+  "session_id": "MTG-20261204-232842",
+  "title": "Google Meet Strategy Sync",
+  "meeting_mode": "google_meet",
+  "participants": [],
+  "notes": {
+    "executive_summary": "Captured 2 key discussion point(s) from 'Google Meet Strategy Sync' (Google Meet).",
+    "key_points": [
+      {
+        "category": "Strategy",
+        "point": "Meeting 'Google Meet Strategy Sync' (google_meet) conducted with team.",
+        "highlight": "Point #1"
+      },
+      {
+        "category": "Creatives & Offers",
+        "point": "Reviewed campaign performance, 10:90 & festive creative offers, lead velocity, and next-week priorities.",
+        "highlight": "Point #2"
+      }
+    ],
+    "decisions": [
+      "Meeting 'Google Meet Strategy Sync' (google_meet) conducted with team.",
+      "Reviewed campaign performance, 10:90 & festive creative offers, lead velocity, and next-week priorities."
+    ],
+    "action_items": [
+      {
+        "task": "Circulate 'Google Meet Strategy Sync' notes and align on next deliverables",
+        "owner": "Aria / Marketing Lead",
+        "due": "Tomorrow"
+      }
+    ],
+    "next_steps": "Notes saved to workspace archive and shared with all meeting participants."
+  },
+  "raw_transcript": "",
+  "ended_at": "2026-12-04T23:28:47"
+}
